@@ -1,0 +1,153 @@
+/* General Body Styles */
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  background-color: #f4f4f4;
+  margin: 0;
+  padding: 20px;
+  color: #333;
+}
+
+/* Resume Container */
+.resume-container {
+  display: flex;
+  max-width: 900px;
+  margin: auto;
+  background-color: #ffffff;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+  min-height: calc(100vh - 40px);
+}
+
+/* Sidebar Styles */
+.sidebar {
+  width: 35%;
+  background-color: #004d66;
+  color: #ffffff;
+  padding: 30px;
+}
+
+.sidebar h1 {
+  font-size: 2.5rem;
+  margin-top: 15px;
+  margin-bottom: 20px;
+  font-weight: 300;
+}
+
+.sidebar-section h2 {
+  font-size: 1.2rem;
+  border-bottom: 1px solid #ffffff;
+  padding-bottom: 5px;
+  margin-top: 25px;
+  margin-bottom: 15px;
+  font-weight: 500;
+}
+
+.sidebar-section p {
+  margin: 0 0 10px;
+  line-height: 1.4;
+}
+
+.sidebar-section ul {
+  list-style-type: disc;
+  padding-left: 20px;
+  margin: 0;
+}
+
+.sidebar-section ul li {
+  margin-bottom: 10px;
+  line-height: 1.4;
+}
+
+/* Profile Image */
+.profile-image-container {
+  width: 150px;
+  height: 150px;
+  overflow: hidden;
+  margin-bottom: 15px;
+}
+
+.profile-image {
+  width: 100%;
+  height: auto;
+}
+
+/* Main Content Styles */
+.main-content {
+  width: 65%;
+  padding: 30px;
+}
+
+.summary {
+  font-size: 1rem;
+  line-height: 1.6;
+  margin-bottom: 30px;
+  color: #555;
+}
+
+.section {
+  margin-bottom: 30px;
+}
+
+.section h2 {
+  font-size: 1.5rem;
+  color: #004d66;
+  border-bottom: 2px solid #004d66;
+  padding-bottom: 8px;
+  margin-bottom: 20px;
+}
+
+/* Education Section */
+.education-entry {
+  margin-bottom: 20px;
+}
+
+.education-entry h3 {
+  font-size: 1.2rem;
+  margin: 0 0 5px;
+  font-weight: 600;
+}
+
+.education-entry p {
+  margin: 0;
+  font-style: italic;
+  color: #555;
+}
+
+/* Experience Section - Job Entry */
+.job-entry {
+  display: flex;
+  margin-bottom: 25px;
+}
+
+.job-dates {
+  width: 25%;
+  font-weight: 500;
+  color: #333;
+}
+
+.job-details {
+  width: 75%;
+}
+
+.job-details h3 {
+  font-size: 1.2rem;
+  margin: 0 0 5px;
+  font-weight: 600;
+}
+
+.job-details .company {
+  margin: 0 0 10px;
+  font-style: italic;
+  color: #555;
+}
+
+.job-details ul {
+  list-style-type: disc;
+  padding-left: 20px;
+  margin: 0;
+  color: #555;
+}
+
+.job-details ul li {
+  margin-bottom: 8px;
+  line-height: 1.5;
+}
